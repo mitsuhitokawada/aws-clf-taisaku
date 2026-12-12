@@ -39,6 +39,15 @@
 - 試験ガイドの改訂は公開の約1か月後に試験へ反映。旧名と新名の両方を押さえる（QuickSight→Amazon Quick、SageMaker→SageMaker AI など。用語集の「旧名→新名」）。
 - ルートユーザーにしかできない作業は、IAM のドキュメントの公式の一覧で確認する（アカウント名・連絡先の変更は IAM でも可）。
 
+## AIB（AWS Certified AI Business Strategist、AIB-C01）の対策ツール：aib/index.html
+- 受験日：2027-01-09（土）。ベータ版（85問・170分）で受ける想定。ベータ版は 2026-09-29 から。Qiita とサーバーワークスの受験記では 2027-02-15 まで（AWS 公式では未確認）。
+- 公開ページ：https://mitsuhitokawada.github.io/aws-clf-taisaku/aib/
+- 作り：CLF の index.html と同じ画面の処理。データ（SECTIONS、PLAN、READ、KORE、PGROUPS、PRODUCTS、TRAPS 01〜13、PAIRS、STUMBLE、TECH、GLOSS、QS）だけ AIB 用。保存キーは aib_。
+- 画面の処理を CLF 側で直したら、aib/index.html にも同じ直しを入れる（自動では反映されない）。
+- 出典：公式の試験ガイド（日本語版、4ドメイン・13タスク）、AWS の講座「ビジネスパーソンのための AI 資格講座」のスライド（ユーザーが共有。AWS の著作物なので問題文は写さない）、受験記（サーバーワークスのブログ、Qiita）。
+- 受験記の傾向：ROI・KPI、ガバナンス、データ戦略が多め。成熟度モデルのフェーズ判定、「まず何をするか」。AWS のサービスはほぼ出ない。CLF 合格特典の50%割引バウチャーはベータ版に使えなかった（ブログの時点）。
+- 2026-12-12 時点：問題68問（D1 14、D2 15、D3 14、D4 15、総仕上げ 10）。本番形式は85問に足りないので、間違いを解剖しながら増やす。
+
 ## 次にやること
 - D1 から精読とクイズ。ユーザーが貼った間違いを解剖して反映する。
 - 2026-11-05 に8分野すべての追加問題を入れた（合計324問）。旧名・新名：AppStream 2.0→WorkSpaces Applications、Application Migration Service→AWS Transform MGN。Migration Hub、Application Discovery Service、WorkSpaces Secure Browser は新規受付を終了。
